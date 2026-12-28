@@ -1,4 +1,6 @@
-Pillow
-moderngl<6
-ModernGL.ext.obj
-pyrr>=0.8.4
+moderngl>=6.0.1b5
+glcontext
+pillow
+pyglm
+pytest
+pywavefront
